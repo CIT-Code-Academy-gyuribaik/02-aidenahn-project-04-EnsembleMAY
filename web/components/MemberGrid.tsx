@@ -11,6 +11,7 @@ const PART_KOR: Record<string, string> = {
   Viola: "비올라",
   Cello: "첼로",
   Piano: "피아노",
+  Oboe: "오보에",
 };
 
 export default function MemberGrid() {
