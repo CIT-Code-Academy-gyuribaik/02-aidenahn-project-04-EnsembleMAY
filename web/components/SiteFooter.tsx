@@ -38,9 +38,11 @@ export default function SiteFooter() {
             >
               @ensemble_m.a.y
             </a>
-            <a href={`tel:${CONTACT.tel.replace(/[^0-9+]/g, "")}`}>
-              <b>TEL :</b>&nbsp;{CONTACT.tel}
-            </a>
+            {CONTACT.email && (
+              <a href={`mailto:${CONTACT.email}`}>
+                <b>EMAIL :</b>&nbsp;{CONTACT.email}
+              </a>
+            )}
           </p>
           <p className="foot__c">
             Copyright © 2026 <b>{T.common.siteName[lang]}</b>{" "}
