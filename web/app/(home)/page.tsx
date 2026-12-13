@@ -28,7 +28,7 @@ export default function HomePage() {
             </div>
 
             <p className="hero__en">
-              <span>A string ensemble created by children who love music</span>
+              <span>A gathering of musically accompanied youth</span>
               <span>We practice sharing and service through music</span>
             </p>
           </div>
